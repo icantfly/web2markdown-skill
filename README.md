@@ -6,20 +6,20 @@
 
 ### 基本用法
 
-直接告诉 Claude："获取 https://github.com/icantfly/web2markdown-skill 并转换为 Markdown"
+直接告诉 Claude："获取 https://example.com 并转换为 Markdown"
 
 ### 使用隐身模式（绕过反爬）
 
 对于有反爬机制的网站（如 Cloudflare 保护），使用隐身模式：
 
 ```
-fetch https://github.com/icantfly/web2markdown-skill with stealthy-fetch
+fetch https://example.com with stealthy-fetch
 ```
 
 或更详细地指定选项：
 
 ```
-使用 scrapling stealthy-fetch 获取 https://github.com/icantfly/web2markdown-skill，启用网络等待和 AI 优化模式
+使用 scrapling stealthy-fetch 获取 https://github.com/user/repo，启用网络等待和 AI 优化模式
 ```
 
 ### 命令行直接运行
@@ -65,7 +65,7 @@ python scripts/web2md.py "https://example.com"
 
 **基本隐身抓取：**
 ```bash
-scrapling extract stealthy-fetch "https://github.com/icantfly/web2markdown-skill" output.md
+scrapling extract stealthy-fetch "https://example.com" output.md
 ```
 
 **解决 Cloudflare 挑战：**
